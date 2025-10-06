@@ -1,0 +1,20 @@
+.card{
+  display: flex;
+  justify-content: space-around;
+  width: 400px;
+  margin: 0 auto;
+  text-align: center;
+  border-bottom: 4px solid rgb(191, 191, 219);
+  background-color: lightgrey;
+  padding: 20px;
+  border-radius: 10px;
+}
+.card :hover{
+  box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+.card-image{
+  width: 200px;
+  height: 200px;
+  border-radius: 10px;
+}
